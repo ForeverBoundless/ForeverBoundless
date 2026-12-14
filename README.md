@@ -44,7 +44,7 @@ A playful, unofficial SMUS-themed paper market and browser arcade built around f
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=700&amp;size=18&amp;duration=3000&amp;pause=1100&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=45&amp;lines=CURIOUS+BY+DEFAULT;BUILD+SOMETHING+INTERESTING;SOUND+WITHOUT+LIMITS"
+    src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=700&amp;size=18&amp;duration=3000&amp;pause=1100&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=45&amp;lines=SOUND+WITHOUT+LIMITS;ENDLESS+EXPLORATION"
     alt="Curious by default · Build something interesting · Sound without limits"
   />
   <br/>
