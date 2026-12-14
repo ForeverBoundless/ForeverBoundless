@@ -1,12 +1,14 @@
+<h1 align="center">Michael Carpiano</h1>
+
 <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&amp;height=240&amp;color=0:080B16,25:112B53,55:087F91,80:633CB0,100:0A1020&amp;text=MICHAEL%20CARPIANO&amp;fontSize=48&amp;fontColor=E9FAFF&amp;fontFamily=Inter&amp;fontAlignY=38&amp;animation=twinkling&amp;section=header"
     width="100%"
-    alt="Michael Carpiano"
+    alt="Animated Michael Carpiano banner"
   />
   <img
     src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=20&amp;duration=2300&amp;pause=650&amp;color=7DE4FF&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=55&amp;lines=Creative+software+and+audio;Building+browser-based+instruments;Turning+curiosity+into+working+software;Sometimes+building+something+ridiculous"
-    alt=""
+    alt="Creative software and audio · Building browser-based instruments"
   />
   <br/>
   <strong>CREATIVE SOFTWARE &nbsp;·&nbsp; AUDIO &nbsp;·&nbsp; INTERACTIVE TOOLS</strong>
@@ -53,7 +55,7 @@ A joke project that got wildly out of hand: a fictional economy with virtual cur
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=700&amp;size=18&amp;duration=3000&amp;pause=1100&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=45&amp;lines=CURIOUS+BY+DEFAULT;BUILD+SOMETHING+INTERESTING;SOUND+WITHOUT+LIMITS"
-    alt=""
+    alt="Curious by default · Build something interesting · Sound without limits"
   />
   <br/>
   <sub>ForeverBoundless · Michael Carpiano</sub>
