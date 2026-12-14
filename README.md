@@ -1,142 +1,55 @@
- <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=290&color=0:080B12,35:102C40,70:15566A,100:243B86&text=MICHAEL%20CARPIANO&fontSize=48&fontColor=E7FAFF&fontFamily=Orbitron&fontAlign=50&fontAlignY=38&desc=SOFTWARE%20%E2%80%A2%20CREATIVE%20TECHNOLOGY%20%E2%80%A2%20AUDIO&descSize=14&descAlign=50&descAlignY=59&animation=twinkling&section=header" width="100%" />
+\<div align="center">   \<img src="[https://capsule-render.vercel.app/api?type=venom&height=260&color=0:080B16,25:112B53,50:087F91,75:633CB0,100:0A1020&text=MICHAEL%20CARPIANO&fontSize=48&fontColor=E9FAFF&fontFamily=Inter&fontAlignY=40&animation=twinkling&section=header](https://capsule-render.vercel.app/api?type=venom\&height=260\&color=0:080B16,25:112B53,50:087F91,75:633CB0,100:0A1020\&text=MICHAEL%20CARPIANO\&fontSize=48\&fontColor=E9FAFF\&fontFamily=Inter\&fontAlignY=40\&animation=twinkling\&section=header)" width="100%"/>
 
-  <br/>
+&#x20; \<img src="[https://readme-typing-svg.demolab.com/?font=Inter&size=22&duration=2800&pause=650&color=7DE4FF&center=true&vCenter=true&width=850&height=55&lines=Creative+software+%26+audio;Building+browser-based+instruments;Turning+curiosity+into+working+software;Occasionally+building+something+ridiculous](https://readme-typing-svg.demolab.com/?font=Inter\&size=22\&duration=2800\&pause=650\&color=7DE4FF\&center=true\&vCenter=true\&width=850\&height=55\&lines=Creative+software+%26+audio;Building+browser-based+instruments;Turning+curiosity+into+working+software;Occasionally+building+something+ridiculous)" alt="Animated introduction"/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=750&color=7DE4FF&center=true&vCenter=true&width=850&height=50&repeat=true&lines=Building+creative+software.;Making+sound+in+the+browser.;Turning+curiosity+into+working+systems.;Occasionally+building+something+completely+ridiculous." />
+&#x20; \<br/>
 
-  <br/><br/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,html,css,supabase,postgres,git,vercel&theme=dark](https://skillicons.dev/icons?i=js,html,css,supabase,postgres,git,vercel\&theme=dark)" />
 
-  <a href="https://github.com/ForeverBoundless">
-    <img src="https://img.shields.io/badge/GITHUB-ForeverBoundless-121A27?style=for-the-badge&logo=github&logoColor=7DE4FF"/>
-  </a>
-  <a href="https://overture-instruments.vercel.app/">
-    <img src="https://img.shields.io/badge/OVERTURE-Explore-123B4B?style=for-the-badge&logo=webcomponentsdotorg&logoColor=7DE4FF"/>
-  </a>
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## What I Do
 
-  **INDEPENDENT DEVELOPER · CREATIVE TECHNOLOGY · SOFTWARE ENGINEERING**
+I build software that makes interesting ideas interactive. Most of my work revolves around creative technology, audio, synthesizers and browser-based applications.
 
-</div>
+Two projects in particular represent rather different sides of that.
 
-## About
+## 01 — OVERTURE INSTRUMENTS
 
-I'm interested in building software that makes complex things interactive.
-
-A lot of my work revolves around audio technology, creative software, and web applications. I enjoy taking an idea beyond the initial experiment: designing the interface, working out the underlying systems, and refining the details until it becomes something people can actually use.
-
-My projects range from fairly ambitious creative-technology tools to considerably less serious experiments.
-
-## Selected Projects
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=95&color=0:080D17,50:113B50,100:176B80&text=01%20%E2%80%94%20OVERTURE%20INSTRUMENTS&fontSize=23&fontColor=8BEAFF&fontFamily=Orbitron&animation=scaleIn" width="100%"/>
-  <br/>
-  <sub>MY MAIN PROJECT · CREATIVE TECHNOLOGY · OPEN SOURCE</sub>
-  <br/><br/>
-  <a href="https://overture-instruments.vercel.app/">
-    <img src="https://img.shields.io/badge/OPEN%20OVERTURE-7DE4FF?style=for-the-badge&logo=webcomponentsdotorg&logoColor=07121A"/>
-  </a>
-  <a href="https://github.com/ForeverBoundless/Overture-Instruments">
-    <img src="https://img.shields.io/badge/SOURCE%20CODE-172331?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-  </a>
-</div>
-
-### Overture Instruments
+\<div align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=venom&height=90&color=0:071B2B,50:075A75,100:343D91&text=OVERTURE&fontFamily=Inter&fontSize=35&fontColor=9BEAFF&animation=scaleIn](https://capsule-render.vercel.app/api?type=venom\&height=90\&color=0:071B2B,50:075A75,100:343D91\&text=OVERTURE\&fontFamily=Inter\&fontSize=35\&fontColor=9BEAFF\&animation=scaleIn)" width="100%"/>
+&#x20; \<sub>MY MAIN PROJECT · CREATIVE TECHNOLOGY · OPEN SOURCE\</sub>
+&#x20; \<br/>\<br/>
+&#x20; \<a href="[https://overture-instruments.vercel.app/](https://overture-instruments.vercel.app/)">Explore Overture\</a> · \<a href="[https://github.com/ForeverBoundless/Overture-Instruments](https://github.com/ForeverBoundless/Overture-Instruments)">Source code\</a>
+\</div>
 
 **Sound without limits.**
 
-An independent creative-technology project focused on bringing electronic instruments and sound-design tools into the browser.
+An independent project bringing electronic instruments and sound design into the browser. Features instrument-specific synthesizer emulators, custom audio engines, MIDI support, a modular synthesis environment called OMNI, and interactive sound-design experiments.
 
-This is the project I put the most sustained work into. It combines software development, audio engineering, interface design, and an interest in the architecture and behaviour of electronic instruments.
+Built with JavaScript, Web Audio API, Web MIDI, HTML and CSS.
 
-Some of its features include:
+## 02 — SMUSCOIN
 
-- **Instrument library:** Browser-based models of synthesizers, keyboards, organs, and rhythm machines, each with instrument-specific controls and sound engines.
-- **Overture OMNI:** A modular synthesis environment for building instruments by connecting oscillators, filters, envelopes, effects, modulation, and performance modules.
-- **Sound design experiments:** Interactive laboratories exploring synthesis, waveforms, filters, harmonics, modulation, and other audio concepts.
-- **MIDI integration:** Support for compatible external MIDI controllers.
-- **Community:** Tools for sharing, publishing, and exploring instrument patches.
+\<div align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rounded&height=90&color=0:24102F,40:792A72,75\:C34286,100\:FF8A70&text=SMUSCOIN&fontFamily=Inter&fontSize=34&fontColor=FFE7F5&animation=twinkling](https://capsule-render.vercel.app/api?type=rounded\&height=90\&color=0:24102F,40:792A72,75\:C34286,100\:FF8A70\&text=SMUSCOIN\&fontFamily=Inter\&fontSize=34\&fontColor=FFE7F5\&animation=twinkling)" width="100%"/>
+&#x20; \<sub>THE SILLY PROJECT · QUESTIONABLE ENGINEERING DECISIONS\</sub>
+\</div>
 
-Built with JavaScript, the Web Audio API, Web MIDI, HTML, and CSS.
+A deliberately unserious project that somehow evolved into an elaborate fictional economy. Virtual currency, simulated markets, user accounts, leaderboards and a digital marketplace.
 
-The underlying idea is simple: electronic instruments shouldn't be inaccessible simply because someone doesn't own the original hardware or expensive software.
+Built with JavaScript, Supabase and PostgreSQL.
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:7DE4FF,50:2868BA,100:7D6BFF" width="100%"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=100&color=0:211326,50:542B51,100:9B4269&text=02%20%E2%80%94%20SMUSCOIN&fontSize=28&fontColor=FFD3E9&fontFamily=Bungee&animation=twinkling" width="100%"/>
-  <br/>
-  <sub>THE NOT-SO-SERIOUS PROJECT · A QUESTIONABLE USE OF ENGINEERING SKILLS</sub>
-  <br/><br/>
-  <a href="https://github.com/ForeverBoundless/SMUSCoin">
-    <img src="https://img.shields.io/badge/VIEW%20THE%20PROJECT-542B51?style=for-the-badge&logo=github&logoColor=FFD3E9"/>
-  </a>
-</div>
-
-### SMUSCoin
-
-**Vivat SMUSCoinitas.**
-
-A deliberately ridiculous side project built around a fictional currency and an increasingly elaborate imaginary economy.
-
-Unlike Overture, SMUSCoin isn't intended to be a serious creative-technology project or a particularly profound contribution to software engineering. It started as a silly idea and gradually turned into a much larger web application than it probably needed to be.
-
-It includes:
-
-- Fictional digital currency and persistent account balances.
-- A simulated exchange and transaction history.
-- A digital-file marketplace with ownership transfers.
-- User profiles, authentication, and leaderboards.
-- Various intentionally over-the-top interface features and Easter eggs.
-
-Built with JavaScript, Supabase, and PostgreSQL.
-
-**Essentially, SMUSCoin is what happens when you take a joke project far too seriously from a programming perspective.**
-
-The currency is entirely fictional and has no real-world monetary value.
+**Basically, I took a joke far too seriously and started writing software for it.**
 
 ---
 
-## Technologies
+\<div align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com/?font=Inter&weight=700&size=19&duration=3200&pause=1200&color=9B8CFF&center=true&vCenter=true&width=650&height=45&lines=CURIOUS+BY+DEFAULT.;BUILD+SOMETHING+INTERESTING.;SOUND+WITHOUT+LIMITS](https://readme-typing-svg.demolab.com/?font=Inter\&weight=700\&size=19\&duration=3200\&pause=1200\&color=9B8CFF\&center=true\&vCenter=true\&width=650\&height=45\&lines=CURIOUS+BY+DEFAULT.;BUILD+SOMETHING+INTERESTING.;SOUND+WITHOUT+LIMITS)." alt="Animated closing message"/>
 
-<div align="center">
+\<br/>\<br/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:633CB0,50:087F91,100:080B16&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:633CB0,50:087F91,100:080B16\&section=footer)" width="100%"/>
 
-  <img src="https://skillicons.dev/icons?i=js,html,css,python,java,git,github,supabase,postgres,vercel&theme=dark" />
-
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/WEB%20AUDIO%20API-142C3B?style=flat-square&logo=webaudio&logoColor=7DE4FF"/>
-  <img src="https://img.shields.io/badge/WEB%20MIDI-142C3B?style=flat-square&logo=musicbrainz&logoColor=7DE4FF"/>
-  <img src="https://img.shields.io/badge/POSTGRESQL-142C3B?style=flat-square&logo=postgresql&logoColor=7DE4FF"/>
-
-</div>
-
-## Currently Interested In
-
-`Audio DSP` · `Software Engineering` · `Synthesizer Architecture` · `Modular Systems` · `Interactive Design` · `Web Technologies`
-
----
-
-<div align="center">
-
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=17&duration=3500&pause=1500&color=7DE4FF&center=true&vCenter=true&width=650&height=45&lines=CURIOUS+BY+DEFAULT.;BUILD+SOMETHING+INTERESTING.;SOUND+WITHOUT+LIMITS." />
-
-  <br/>
-
-  <sub>ForeverBoundless · Michael Carpiano</sub>
-
-  <br/><br/>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B86,50:15566A,100:080B12&height=130&section=footer&animation=twinkling" width="100%"/>
-
-</div>
+\</div>
