@@ -51,4 +51,92 @@ My projects range from fairly ambitious creative-technology tools to considerabl
 
 **Sound without limits.**
 
-An independent creative-technology project focused on bringing electronic
+An independent creative-technology project focused on bringing electronic instruments and sound-design tools into the browser.
+
+This is the project I put the most sustained work into. It combines software development, audio engineering, interface design, and an interest in the architecture and behaviour of electronic instruments.
+
+Some of its features include:
+
+- **Instrument library:** Browser-based models of synthesizers, keyboards, organs, and rhythm machines, each with instrument-specific controls and sound engines.
+- **Overture OMNI:** A modular synthesis environment for building instruments by connecting oscillators, filters, envelopes, effects, modulation, and performance modules.
+- **Sound design experiments:** Interactive laboratories exploring synthesis, waveforms, filters, harmonics, modulation, and other audio concepts.
+- **MIDI integration:** Support for compatible external MIDI controllers.
+- **Community:** Tools for sharing, publishing, and exploring instrument patches.
+
+Built with JavaScript, the Web Audio API, Web MIDI, HTML, and CSS.
+
+The underlying idea is simple: electronic instruments shouldn't be inaccessible simply because someone doesn't own the original hardware or expensive software.
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:7DE4FF,50:2868BA,100:7D6BFF" width="100%"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&height=100&color=0:211326,50:542B51,100:9B4269&text=02%20%E2%80%94%20SMUSCOIN&fontSize=28&fontColor=FFD3E9&fontFamily=Bungee&animation=twinkling" width="100%"/>
+  <br/>
+  <sub>THE NOT-SO-SERIOUS PROJECT · A QUESTIONABLE USE OF ENGINEERING SKILLS</sub>
+  <br/><br/>
+  <a href="https://github.com/ForeverBoundless/SMUSCoin">
+    <img src="https://img.shields.io/badge/VIEW%20THE%20PROJECT-542B51?style=for-the-badge&logo=github&logoColor=FFD3E9"/>
+  </a>
+</div>
+
+### SMUSCoin
+
+**Vivat SMUSCoinitas.**
+
+A deliberately ridiculous side project built around a fictional currency and an increasingly elaborate imaginary economy.
+
+Unlike Overture, SMUSCoin isn't intended to be a serious creative-technology project or a particularly profound contribution to software engineering. It started as a silly idea and gradually turned into a much larger web application than it probably needed to be.
+
+It includes:
+
+- Fictional digital currency and persistent account balances.
+- A simulated exchange and transaction history.
+- A digital-file marketplace with ownership transfers.
+- User profiles, authentication, and leaderboards.
+- Various intentionally over-the-top interface features and Easter eggs.
+
+Built with JavaScript, Supabase, and PostgreSQL.
+
+**Essentially, SMUSCoin is what happens when you take a joke project far too seriously from a programming perspective.**
+
+The currency is entirely fictional and has no real-world monetary value.
+
+---
+
+## Technologies
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=js,html,css,python,java,git,github,supabase,postgres,vercel&theme=dark" />
+
+  <br/><br/>
+
+  <img src="https://img.shields.io/badge/WEB%20AUDIO%20API-142C3B?style=flat-square&logo=webaudio&logoColor=7DE4FF"/>
+  <img src="https://img.shields.io/badge/WEB%20MIDI-142C3B?style=flat-square&logo=musicbrainz&logoColor=7DE4FF"/>
+  <img src="https://img.shields.io/badge/POSTGRESQL-142C3B?style=flat-square&logo=postgresql&logoColor=7DE4FF"/>
+
+</div>
+
+## Currently Interested In
+
+`Audio DSP` · `Software Engineering` · `Synthesizer Architecture` · `Modular Systems` · `Interactive Design` · `Web Technologies`
+
+---
+
+<div align="center">
+
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=17&duration=3500&pause=1500&color=7DE4FF&center=true&vCenter=true&width=650&height=45&lines=CURIOUS+BY+DEFAULT.;BUILD+SOMETHING+INTERESTING.;SOUND+WITHOUT+LIMITS." />
+
+  <br/>
+
+  <sub>ForeverBoundless · Michael Carpiano</sub>
+
+  <br/><br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B86,50:15566A,100:080B12&height=130&section=footer&animation=twinkling" width="100%"/>
+
+</div>
