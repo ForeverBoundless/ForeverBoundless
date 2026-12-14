@@ -46,8 +46,7 @@ Built with JavaScript, Supabase and PostgreSQL.
 
 ---
 
-\<div align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com/?font=Inter&weight=700&size=19&duration=3200&pause=1200&color=9B8CFF&center=true&vCenter=true&width=650&height=45&lines=CURIOUS+BY+DEFAULT.;BUILD+SOMETHING+INTERESTING.;SOUND+WITHOUT+LIMITS](https://readme-typing-svg.demolab.com/?font=Inter\&weight=700\&size=19\&duration=3200\&pause=1200\&color=9B8CFF\&center=true\&vCenter=true\&width=650\&height=45\&lines=CURIOUS+BY+DEFAULT.;BUILD+SOMETHING+INTERESTING.;SOUND+WITHOUT+LIMITS)." alt="Animated closing message"/>
+\<div align="center">   \<img src="[https://readme-typing-svg.demolab.com/?font=Inter&weight=700&size=19&duration=3200&pause=1200&color=9B8CFF&center=true&vCenter=true&width=650&height=45&lines=CURIOUS+BY+DEFAULT.;BUILD+SOMETHING+INTERESTING.;SOUND+WITHOUT+LIMITS](https://readme-typing-svg.demolab.com/?font=Inter\&weight=700\&size=19\&duration=3200\&pause=1200\&color=9B8CFF\&center=true\&vCenter=true\&width=650\&height=45\&lines=CURIOUS+BY+DEFAULT.;BUILD+SOMETHING+INTERESTING.;SOUND+WITHOUT+LIMITS)." alt="Animated closing message"/>
 
 \<br/>\<br/>
 \<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:633CB0,50:087F91,100:080B16&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:633CB0,50:087F91,100:080B16\&section=footer)" width="100%"/>
